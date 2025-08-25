@@ -1,0 +1,27 @@
+{
+  "name": "graphql",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/singh-rajps/GraphQl.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/singh-rajps/GraphQl/issues"
+  },
+  "homepage": "https://github.com/singh-rajps/GraphQl#readme",
+  "description": "",
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "apollo-server-core": "^3.13.0",
+    "graphql": "16.11.0 apollo-server@5.0.0",
+    "nodemon": "^3.1.10"
+  }
+}
